@@ -1,5 +1,5 @@
 CI Script on push: 
-`# This is a basic workflow to help you get started with Actions
+<pre># This is a basic workflow to help you get started with Actions
 
 name: CI
 
@@ -35,4 +35,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
           BRANCH: gh-pages # The branch the action should deploy to.
           FOLDER: out # The folder the action should deploy.
-          CLEAN: true # Automatically remove deleted files from the deploy branch`
+          CLEAN: true # Automatically remove deleted files from the deploy branch</pre>
